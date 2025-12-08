@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/home/lordmathi/Documents/Proyects/Borring/TextClasification/SentimentClassification/API/API.csproj": {}
+    "/home/lordmathi/Documents/Proyects/Net/sentiment_analyzer/API/API.csproj": {}
   },
   "projects": {
-    "/home/lordmathi/Documents/Proyects/Borring/TextClasification/SentimentClassification/API/API.csproj": {
+    "/home/lordmathi/Documents/Proyects/Net/sentiment_analyzer/API/API.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/lordmathi/Documents/Proyects/Borring/TextClasification/SentimentClassification/API/API.csproj",
+        "projectUniqueName": "/home/lordmathi/Documents/Proyects/Net/sentiment_analyzer/API/API.csproj",
         "projectName": "API",
-        "projectPath": "/home/lordmathi/Documents/Proyects/Borring/TextClasification/SentimentClassification/API/API.csproj",
+        "projectPath": "/home/lordmathi/Documents/Proyects/Net/sentiment_analyzer/API/API.csproj",
         "packagesPath": "/home/lordmathi/.nuget/packages/",
-        "outputPath": "/home/lordmathi/Documents/Proyects/Borring/TextClasification/SentimentClassification/API/obj/",
+        "outputPath": "/home/lordmathi/Documents/Proyects/Net/sentiment_analyzer/API/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/lordmathi/.nuget/NuGet/NuGet.Config"
@@ -26,8 +26,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "/home/lordmathi/Documents/Proyects/Borring/TextClasification/SentimentClassification/LLM/LLM.csproj": {
-                "projectPath": "/home/lordmathi/Documents/Proyects/Borring/TextClasification/SentimentClassification/LLM/LLM.csproj"
+              "/home/lordmathi/Documents/Proyects/Net/sentiment_analyzer/LLM/LLM.csproj": {
+                "projectPath": "/home/lordmathi/Documents/Proyects/Net/sentiment_analyzer/LLM/LLM.csproj"
               }
             }
           }
@@ -96,14 +96,14 @@
         }
       }
     },
-    "/home/lordmathi/Documents/Proyects/Borring/TextClasification/SentimentClassification/LLM/LLM.csproj": {
+    "/home/lordmathi/Documents/Proyects/Net/sentiment_analyzer/LLM/LLM.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/lordmathi/Documents/Proyects/Borring/TextClasification/SentimentClassification/LLM/LLM.csproj",
+        "projectUniqueName": "/home/lordmathi/Documents/Proyects/Net/sentiment_analyzer/LLM/LLM.csproj",
         "projectName": "LLM",
-        "projectPath": "/home/lordmathi/Documents/Proyects/Borring/TextClasification/SentimentClassification/LLM/LLM.csproj",
+        "projectPath": "/home/lordmathi/Documents/Proyects/Net/sentiment_analyzer/LLM/LLM.csproj",
         "packagesPath": "/home/lordmathi/.nuget/packages/",
-        "outputPath": "/home/lordmathi/Documents/Proyects/Borring/TextClasification/SentimentClassification/LLM/obj/",
+        "outputPath": "/home/lordmathi/Documents/Proyects/Net/sentiment_analyzer/LLM/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/lordmathi/.nuget/NuGet/NuGet.Config"

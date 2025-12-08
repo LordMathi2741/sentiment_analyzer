@@ -52,8 +52,7 @@ namespace LLM.ConsoleApp
 
         #endregion
 
-        private static string MLNetModelPath =
-            "/home/lordmathi/Documents/Proyects/Borring/TextClasification/SentimentClassification/LLM/LLM.mlnet";
+        private static string MLNetModelPath = Path.Combine(AppContext.BaseDirectory, "LLM.mlnet");
 
         public static readonly Lazy<PredictionEngine<ModelInput, ModelOutput>> PredictEngine = new Lazy<PredictionEngine<ModelInput, ModelOutput>>(() => CreatePredictEngine(), true);
 

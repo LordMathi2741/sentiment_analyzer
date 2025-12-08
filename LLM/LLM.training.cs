@@ -13,7 +13,7 @@ namespace LLM.ConsoleApp
 {
     public partial class LLM
     {
-        public const string RetrainFilePath =  @"/home/lordmathi/Documents/Proyects/Borring/TextClasification/SentimentClassification/yelp_labelled.txt";
+        public const string RetrainFilePath =  @"/home/lordmathi/Documents/Proyects/Net/sentiment_analyzer/yelp_labelled.txt";
         public const char RetrainSeparatorChar = '	';
         public const bool RetrainHasHeader =  false;
         public const bool RetrainAllowQuoting =  false;

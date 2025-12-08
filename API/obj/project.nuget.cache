@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "XIPky8FamOM=",
+  "dgSpecHash": "Jixx7Ir/xjM=",
   "success": true,
-  "projectFilePath": "/home/lordmathi/Documents/Proyects/Borring/TextClasification/SentimentClassification/API/API.csproj",
+  "projectFilePath": "/home/lordmathi/Documents/Proyects/Net/sentiment_analyzer/API/API.csproj",
   "expectedPackageFiles": [
     "/home/lordmathi/.nuget/packages/azure.core/1.38.0/azure.core.1.38.0.nupkg.sha512",
     "/home/lordmathi/.nuget/packages/azure.identity/1.11.4/azure.identity.1.11.4.nupkg.sha512",
@@ -92,9 +92,9 @@
       "code": "NU1902",
       "level": "Warning",
       "message": "Package 'Microsoft.Identity.Web' 3.2.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-rpq8-q44m-2rpg",
-      "projectPath": "/home/lordmathi/Documents/Proyects/Borring/TextClasification/SentimentClassification/API/API.csproj",
+      "projectPath": "/home/lordmathi/Documents/Proyects/Net/sentiment_analyzer/API/API.csproj",
       "warningLevel": 1,
-      "filePath": "/home/lordmathi/Documents/Proyects/Borring/TextClasification/SentimentClassification/API/API.csproj",
+      "filePath": "/home/lordmathi/Documents/Proyects/Net/sentiment_analyzer/API/API.csproj",
       "libraryId": "Microsoft.Identity.Web",
       "targetGraphs": [
         "net8.0"

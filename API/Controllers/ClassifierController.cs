@@ -31,7 +31,7 @@ public sealed class ClassifierController : ControllerBase
         };
         _logger.LogInformation("Calling classification model...");
         var prediction = _classifierService.Classify(inputModel);
-        _logger.LogInformation("Classifier complete.");
+        _logger.LogInformation("Classification completed!.");
         _logger.LogInformation($"Prediction: {JsonSerializer.Serialize(prediction)}");
         return Ok(prediction);
     }

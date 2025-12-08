@@ -1192,11 +1192,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/lordmathi/Documents/Proyects/Borring/TextClasification/SentimentClassification/LLM/LLM.csproj",
+      "projectUniqueName": "/home/lordmathi/Documents/Proyects/Net/sentiment_analyzer/LLM/LLM.csproj",
       "projectName": "LLM",
-      "projectPath": "/home/lordmathi/Documents/Proyects/Borring/TextClasification/SentimentClassification/LLM/LLM.csproj",
+      "projectPath": "/home/lordmathi/Documents/Proyects/Net/sentiment_analyzer/LLM/LLM.csproj",
       "packagesPath": "/home/lordmathi/.nuget/packages/",
-      "outputPath": "/home/lordmathi/Documents/Proyects/Borring/TextClasification/SentimentClassification/LLM/obj/",
+      "outputPath": "/home/lordmathi/Documents/Proyects/Net/sentiment_analyzer/LLM/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/home/lordmathi/.nuget/NuGet/NuGet.Config"

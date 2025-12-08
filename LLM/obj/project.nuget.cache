@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "9i6KjLEcrEA=",
+  "dgSpecHash": "Is4xVKfjofU=",
   "success": true,
-  "projectFilePath": "/home/lordmathi/Documents/Proyects/Borring/TextClasification/SentimentClassification/LLM/LLM.csproj",
+  "projectFilePath": "/home/lordmathi/Documents/Proyects/Net/sentiment_analyzer/LLM/LLM.csproj",
   "expectedPackageFiles": [
     "/home/lordmathi/.nuget/packages/microsoft.ml/3.0.1/microsoft.ml.3.0.1.nupkg.sha512",
     "/home/lordmathi/.nuget/packages/microsoft.ml.cpumath/3.0.1/microsoft.ml.cpumath.3.0.1.nupkg.sha512",

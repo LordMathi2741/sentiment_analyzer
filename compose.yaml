@@ -1,0 +1,16 @@
+﻿services:
+  api:
+    image: api
+    build:
+      context: .
+      dockerfile: ./API/Dockerfile
+    ports:
+      - "5010:5010"
+    expose:
+      - "5010"
+    restart:
+      always
+    container_name: 
+      "sentiment_classification_api"
+    
+
